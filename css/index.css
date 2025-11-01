@@ -1,0 +1,65 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Encabezado */
+header {
+    background-color: #4682B4;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+}
+.bloqueazul{
+
+    text-align:right;
+
+}
+#presentacion{
+     text-align:center;
+}
+nav ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+/* Bloques por colores */
+.bloque {
+    padding: 40px;
+    text-align: center;
+}
+
+.azul { background-color: #8987eb; }
+.amarillo { background-color: #00ff6a; }
+.verde { background-color: #cd329f; color: white; }
+.naranja { background-color: #00fff2; }
+.negro { background-color: #333333; color: white; }
+
+/* Galería */
+.imagenes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.imagenes img {
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid white;
+}
